@@ -1,0 +1,47 @@
+/* Ajustes finales: únicamente paneles interiores, sin alterar el inicio de sesión. */
+.app-body { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.5; }
+.app-body :is(h1,h2,h3,h4,button,input,select,textarea,table) { font-family: "Segoe UI", Arial, sans-serif; }
+.app-body :is(h1,h2,h3,h4) { font-weight: 650; letter-spacing: -.01em; }
+.app-body .panel-heading h3 { font-size: 1.08rem; }
+.app-body .section-intro p, .app-body .panel-heading .muted { color: #52616b !important; }
+.app-body th { font-size: .82rem !important; font-weight: 650 !important; background: #edf1f3 !important; color: #2c3c44 !important; letter-spacing: 0 !important; }
+.app-body td { font-size: .91rem; color: #25343b; }
+.app-body td strong { font-size: .92rem; }
+.app-body .form-help { font-size: .88rem; color:#53636b; }
+.app-body .table-scroll { border-radius: 9px; }
+.app-body select:focus-visible, .app-body input:focus-visible, .app-body textarea:focus-visible { outline: 2px solid #14694b; outline-offset: 1px; }
+.app-body .form-stack select { width: 100%; min-height: 46px; border: 1px solid #cad6db; border-radius: 9px; background: #fff; padding: 10px 12px; color: #1f353d; }
+.correction-current { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:19px; }
+.correction-current > div { padding:13px; border:1px solid #d7e0e4; border-radius:9px; background:#f6f8f9; }
+.correction-current span { display:block; margin-bottom:4px; font-size:.8rem; color:#54636b; }
+.correction-current strong { font-size:1.1rem; color:#172e35; font-variant-numeric:tabular-nums; }
+.app-body [data-correction-field] { display:grid; gap:6px; }
+.app-body [data-correction-field][hidden] { display:none !important; }
+@media(max-width:600px) { .correction-current { grid-template-columns:1fr; } }
+/* Vista de impresión separada: los reportes nunca imprimen la tabla desplazable. */
+.print-document { display:none; }
+@page { size:A4 landscape; margin:14mm 13mm 15mm; }
+@media print {
+    html, body { background:white !important; margin:0 !important; padding:0 !important; }
+    .app-body .sidebar, .app-body .mobile-overlay, .app-body .topbar,
+    .app-body .main-footer { display:none !important; }
+    .app-body .main-content { display:block !important; width:100% !important; min-height:0 !important; padding:0 !important; margin:0 !important; background:white !important; }
+    .app-body .main-content > :not(.print-document) { display:none !important; }
+    .app-body .print-document { display:block !important; color:#111827 !important; font: 9pt/1.35 Arial,"Segoe UI",sans-serif !important; width:100%; background:white; }
+    .print-letterhead { display:flex; align-items:center; gap:13px; border-bottom:1.25pt solid #111827; padding:0 0 11px; margin:0 0 13px; }
+    .print-school-logo { display:block; width:49px; max-height:62px; height:auto; object-fit:contain; }
+    .print-institution { font-size:9.8pt; font-weight:700; letter-spacing:.02em; }
+    .print-letterhead h1 { margin:3px 0 2px !important; font: bold 13pt/1.25 Arial,sans-serif !important; color:#111827 !important; letter-spacing:0 !important; }
+    .print-letterhead p { margin:0; color:#374151; font-size:8pt; }
+    .print-metadata { display:grid; grid-template-columns: 1fr 1fr; gap:5px 20px; margin-bottom:11px; font-size:8.5pt; }
+    .print-totals { display:flex; gap:23px; border-top:1px solid #cbd5e1; border-bottom:1px solid #cbd5e1; padding:7px 0; margin-bottom:13px; font-size:8.5pt; }
+    .print-attendance-table { display:table !important; width:100% !important; min-width:0 !important; max-width:100% !important; table-layout:fixed !important; border-collapse:collapse !important; border:1px solid #aab3ba; }
+    .print-attendance-table thead { display:table-header-group !important; }
+    .print-attendance-table th, .print-attendance-table td { text-align:left !important; vertical-align:middle !important; font:8pt/1.32 Arial,sans-serif !important; padding:5px 6px !important; color:#111827 !important; border:1px solid #aab3ba !important; white-space:normal !important; overflow-wrap:break-word; word-break:normal; }
+    .print-attendance-table th { background:#ebedef !important; font-weight:bold !important; text-transform:none !important; letter-spacing:0 !important; }
+    .print-attendance-table tr { break-inside:avoid-page; page-break-inside:avoid; }
+    .print-attendance-table tbody tr:nth-child(even) { background:#f6f7f8 !important; }
+    .print-attendance-table .print-worker strong { font: bold 8.1pt Arial,sans-serif !important; display:block; color:#111827 !important; }
+    .print-attendance-table .print-worker small { display:block; font-size:7.1pt; color:#374151; margin-top:2px; }
+    .print-footer-note { border-top:1px solid #cbd5e1; color:#4b5563; padding-top:7px; margin-top:12px; font-size:7.8pt; }
+}

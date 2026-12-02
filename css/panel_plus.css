@@ -1,0 +1,91 @@
+/* Refinamientos del panel administrativo, sin modificar su funcionamiento. */
+.app-body {
+    background: #f5f8f3;
+}
+.sidebar {
+    background: linear-gradient(160deg, #103f31, #082e25);
+    border-right: 1px solid rgba(255, 255, 255, .07);
+}
+.sidebar .brand-icon {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .13);
+}
+.side-nav a {
+    border-radius: 13px;
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.side-nav a:not(.selected):hover {
+    background: rgba(255, 255, 255, .09);
+    transform: translateX(3px);
+}
+.side-nav a.selected {
+    background: linear-gradient(95deg, #217c56, #286e50);
+    box-shadow: inset 3px 0 0 #e6c489, 0 10px 22px rgba(0, 0, 0, .08);
+}
+.main-content {
+    background: radial-gradient(circle at 95% 0%, rgba(215, 233, 217, .3), transparent 32%), #f7f9f5;
+}
+.topbar {
+    backdrop-filter: blur(10px);
+}
+.welcome-bar {
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(113deg, #104835, #1a6d4c 62%, #287a56);
+    box-shadow: 0 16px 36px rgba(18, 78, 53, .12);
+    overflow: hidden;
+}
+.welcome-bar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(255,255,255,.26) .7px, transparent .7px);
+    background-size: 22px 22px;
+    mask-image: linear-gradient(100deg, transparent 45%, #000 100%);
+}
+.welcome-bar h2 {
+    letter-spacing: -.055em;
+}
+.stat-card, .panel {
+    border-color: #e7eee7;
+    box-shadow: 0 10px 35px rgba(17, 59, 38, .04);
+    transition: border-color .23s ease, box-shadow .23s ease, transform .23s ease;
+}
+.stat-card {
+    border-radius: 19px;
+    position: relative;
+    overflow: hidden;
+}
+.stat-card::after {
+    content: '';
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    right: -76px;
+    bottom: -95px;
+    border: 1px solid rgba(20, 111, 69, .12);
+    border-radius: 50%;
+    box-shadow: 0 0 0 23px rgba(20, 111, 69, .025);
+    pointer-events: none;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .stat-card:hover, .panel:hover {
+        border-color: #d4e8da;
+        transform: translateY(-3px);
+        box-shadow: 0 19px 41px rgba(20, 82, 53, .09);
+    }
+}
+.btn-primary {
+    background: linear-gradient(105deg, #125b42, #1d805b);
+}
+.btn-primary:hover {
+    background: linear-gradient(105deg, #0d4937, #126f4d);
+}
+.table-scroll tbody tr:hover {
+    background: #f4f9f4;
+}
+@media (prefers-reduced-motion: reduce) {
+    .side-nav a, .stat-card, .panel { transition: none; }
+}

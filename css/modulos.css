@@ -1,0 +1,39 @@
+/* Shared administrative modules */
+.sidebar { overflow-y: auto; }
+.sidebar-section { padding-bottom: 16px; }
+.side-nav { gap: 3px; }
+.side-nav a { padding-top: 10px; padding-bottom: 10px; }
+.module-panel { margin-bottom: 20px; }
+.module-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; }
+.module-filters > div { min-width: 135px; flex: 1 1 150px; }
+.module-filters label { display: block; margin: 0 0 7px; font-size: .8rem; font-weight: 700; }
+.module-filters input, .module-filters select, .form-stack textarea { width: 100%; border: 1px solid #d9e5dd; border-radius: 10px; background: #fff; color: var(--ink); font: inherit; padding: 11px 12px; }
+.module-filters select { min-width: 0; }
+.form-stack textarea { resize: vertical; min-height: 75px; }
+.inline-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.mark-clock { font-size: clamp(2.7rem, 6vw, 5.2rem); font-weight: 800; letter-spacing: -.06em; font-variant-numeric: tabular-nums; color: var(--green); padding: 24px 0 8px; }
+.mark-times { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin: 20px 0; }
+.mark-times > div { border-radius: 13px; padding: 16px; background: #f1f7f2; }
+.mark-times small, .mark-times strong { display: block; }
+.mark-times small { color: #537562; font-size: .82rem; margin-bottom: 6px; }
+.mark-times strong { font-size: 1.5rem; color: #155c42; font-variant-numeric: tabular-nums; }
+.request-item { border: 1px solid #e3ece5; border-radius: 14px; padding: 18px; margin-top: 14px; }
+.request-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.request-heading h3 { font-size: 1rem; margin-bottom: 6px; }
+.request-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+.request-item form { border-top: 1px solid #e7eee8; margin-top: 15px; padding-top: 14px; }
+.compact-stats .stat-card { min-height: 105px; }
+.compact-stats .stat-card strong { font-size: 2rem; }
+.attendance-table { min-width: 730px; }
+.incidence { color: #a66c29; font-weight: 800; }
+@media(max-width:620px) { .mark-times { grid-template-columns: 1fr; } .request-heading { flex-wrap: wrap; } }
+@media print {
+    .sidebar, .topbar, .main-footer, .no-print, .mobile-overlay, .section-intro .btn { display: none !important; }
+    .app-shell, .main-content { display: block !important; width: auto !important; margin: 0 !important; padding: 0 !important; background: white; }
+    .panel, .stat-card { box-shadow: none !important; border: 0; padding: 8px; }
+    .table-scroll { overflow: visible; }
+    .attendance-table { min-width: 0; width: 100%; }
+    th, td { padding: 6px; font-size: 9pt; color: #000; }
+    .stats-grid { grid-template-columns: repeat(4, 1fr); }
+    tr, .stat-card { break-inside: avoid; }
+}

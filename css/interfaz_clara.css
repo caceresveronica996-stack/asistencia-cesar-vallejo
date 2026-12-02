@@ -1,0 +1,27 @@
+/* Ajuste visual 2026: contraste, legibilidad y tablas densas sin alterar el login. */
+:root{--canvas:#f3f5f7;--ink:#1c2930;--muted:#53616c;--line:#dce3e5;--shadow:0 3px 17px rgba(13,34,29,.045);font-family:'Segoe UI',Arial,sans-serif;font-size:15px;color:var(--ink)}
+.app-body{background:#f3f5f7;color:#1c2930}
+.app-body h1,.app-body h2,.app-body h3{font-family:'Segoe UI',Arial,sans-serif;letter-spacing:-.025em;color:#1a2d32}
+.app-body .welcome-bar h2,.app-body .welcome-bar p,.app-body .welcome-bar .welcome-badge{color:#fff}
+.app-body .welcome-bar .welcome-badge{color:#f5d78f}
+.main-content{background:#f3f5f7}.topbar{border-bottom:1px solid #d8dfe2}.topbar h1{font-size:clamp(1.4rem,2vw,1.85rem);font-weight:750}.top-kicker,.section-intro .kicker{color:#35694f}
+.sidebar{background:linear-gradient(180deg,#104333,#0a3127)}.sidebar .side-nav a{font-size:.9rem}.sidebar .brand-text strong{font-size:.98rem}
+.app-body .panel,.app-body .stat-card{background:#fff;border:1px solid #dfe5e7;box-shadow:0 3px 17px rgba(13,34,29,.04);border-radius:15px}
+.app-body .panel-heading h3,.app-body .section-intro h2{font-weight:750;color:#1c2930}
+.app-body .panel-heading .muted,.app-body .section-intro p,.app-body .muted,.app-body .cell-secondary{color:#53616b!important;font-size:.83rem}
+.app-body .subtle-tag{background:#e8efeb;color:#1a6043;font-size:.76rem}
+.app-body th{background:#e9edf0!important;color:#33434b!important;font-size:.76rem!important;font-weight:800;letter-spacing:.035em;padding:13px 14px!important;white-space:nowrap;border-bottom:1px solid #d2dce0}
+.app-body td{font-size:.89rem;color:#283940;padding:12px 14px!important;border-bottom:1px solid #e4e9ec;vertical-align:middle}
+.app-body tbody tr:nth-child(even){background:#fafbfc}.app-body tbody tr:not([hidden]):hover{background:#eef5f0}.app-body td strong{font-size:.89rem;color:#172f2c}.app-body td .cell-secondary{font-size:.79rem;margin-top:4px;color:#586971!important}
+.app-body .table-scroll{border:1px solid #dce3e5;border-radius:11px;overflow-x:auto}
+.app-body .form-stack label,.app-body .module-filters label{color:#33434b;font-size:.85rem}
+.app-body .form-stack input,.app-body .form-stack select,.app-body .form-stack textarea,.app-body .search-form input,.app-body .module-filters input,.app-body .module-filters select{background:#fff;border-color:#cbd6da;color:#25343b;min-height:43px;border-radius:9px}
+.app-body .form-stack input::placeholder,.app-body .search-form input::placeholder{color:#7b8990}
+.app-body .btn{border-radius:9px;min-height:40px;padding:10px 15px;font-weight:700}.app-body .btn-primary{background:#176747}.app-body .btn-primary:hover{background:#105438}.app-body .btn-soft{background:#e9f2ec}
+.app-body .text-link{font-size:.83rem;color:#176b4c}.app-body .pill{font-size:.77rem;padding:5px 10px}
+.app-body .security-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:18px;align-items:start}
+.security-panel{min-width:0}.security-panel .form-stack{gap:9px}.security-help{color:#56646e;font-size:.84rem;line-height:1.5}.security-verify{margin-top:17px;padding:15px;background:#f6f8f9;border:1px solid #dce3e5;border-radius:10px}
+.account-detail{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:12px 2px;border-bottom:1px solid #e1e6e8}.account-detail span{color:#54636e;font-size:.84rem}.account-detail strong{text-align:right;color:#192e31;word-break:break-word;font-weight:720;font-size:.88rem}
+.security-panel .panel-heading .pill{flex-shrink:0}.security-setup{max-width:800px;margin:auto}.security-setup-banner a{color:#1d5f41;text-decoration:underline;font-weight:700}
+@media(max-width:970px){.app-body .security-grid{grid-template-columns:1fr}}@media(max-width:650px){.app-body td{padding:10px!important}.app-body th{padding:10px!important}.app-body .security-grid{grid-template-columns:minmax(0,1fr)}.account-detail{display:block}.account-detail strong{display:block;text-align:left;margin-top:5px}}
+@media print{.app-body,.main-content{background:#fff}.app-body th{color:#1c2930!important}}

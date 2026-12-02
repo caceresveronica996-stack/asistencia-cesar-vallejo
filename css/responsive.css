@@ -1,0 +1,41 @@
+@media (max-width: 1300px) {
+    .dashboard-bottom { grid-template-columns: 1fr; }
+    .sidebar-help { display: none; }
+}
+@media (max-width: 1120px) {
+    .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .content-grid, .content-grid-personal { grid-template-columns: 1fr; }
+}
+@media (max-width: 880px) {
+    .app-shell { display: block; }
+    .sidebar { position: fixed; width: 268px; left: 0; top: 0; bottom: 0; height: 100vh; transform: translateX(-102%); transition: transform .3s ease; box-shadow: 20px 0 50px rgba(5, 36, 20, .08); }
+    .menu-open .sidebar { transform: translateX(0); }
+    .mobile-overlay { display: block; visibility: hidden; opacity: 0; position: fixed; inset: 0; z-index: 9; background: rgba(3, 22, 13, .45); transition: opacity .3s ease, visibility .3s; }
+    .menu-open .mobile-overlay { visibility: visible; opacity: 1; }
+    .menu-toggle { display: inline-flex; }
+    .main-content { padding: 0 22px 22px; }
+    .topbar { padding: 22px 0; }
+    .sidebar-help { display: block; }
+}
+@media (max-width: 620px) {
+    .top-meta .system-indicator, .top-date { display: none; }
+    .topbar h1 { font-size: 1.26rem; }
+    .top-kicker { font-size: .59rem; }
+    .welcome-bar { padding: 25px 24px; min-height: 205px; }
+    .welcome-art { display: none; }
+    .welcome-bar h2 { font-size: 1.65rem; }
+    .stats-grid { gap: 11px; }
+    .stat-card { padding: 17px; min-height: 138px; }
+    .stat-card > strong { font-size: 1.95rem; }
+    .stat-icon { width: 27px; height: 27px; right: 12px; top: 12px; }
+    .stat-label { font-size: .7rem; padding-right: 23px; }
+    .stat-card small { font-size: .67rem; }
+    .panel { padding: 19px; }
+    .panel-heading { flex-wrap: wrap; }
+    .section-intro { flex-direction: column; align-items: flex-start; }
+    .section-intro h2 { font-size: 1.35rem; }
+    .main-footer { flex-direction: column; gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

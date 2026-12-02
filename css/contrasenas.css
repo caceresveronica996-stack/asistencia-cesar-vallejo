@@ -1,0 +1,19 @@
+/* Control de visualizacion de contrasenas. Mantiene la misma estetica institucional. */
+.cv-pass-field { position: relative; display: block; width: 100%; min-width: 0; }
+.cv-pass-field > input { width: 100%; box-sizing: border-box; padding-right: 116px !important; }
+.cv-pass-toggle {
+  position: absolute; top: 50%; right: 8px; transform: translateY(-50%);
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 34px; min-width: 93px; padding: 5px 8px;
+  color: #195b43; background: #f1f7f3; border: 1px solid #cbded2;
+  border-radius: 8px; font: 600 13px/1.2 'Segoe UI', Arial, sans-serif;
+  cursor: pointer; z-index: 2;
+}
+.cv-pass-toggle svg { width: 17px; height: 17px; flex: none; }
+.cv-pass-toggle:hover { background: #e5f1e9; border-color: #9ec8af; }
+.cv-pass-toggle:focus-visible { outline: 3px solid #deb96f; outline-offset: 2px; }
+/* La pantalla de recuperacion usa estilos propios para los botones del formulario. */
+.security-form .cv-pass-toggle,
+.form-stack .cv-pass-toggle { margin: 0; min-height: 34px; min-width: 93px; width: auto; padding: 5px 8px; color: #195b43; background: #f1f7f3; border: 1px solid #cbded2; border-radius: 8px; font: 600 13px/1.2 'Segoe UI', Arial, sans-serif; }
+.security-form .cv-pass-toggle:hover,
+.form-stack .cv-pass-toggle:hover { background: #e5f1e9; }
